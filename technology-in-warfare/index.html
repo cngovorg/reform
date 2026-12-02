@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2e9d7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><script>
+      (function () {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+        try {
+          var saved = getCookie('cngov_theme') || localStorage.getItem('cngov-theme') || 'system';
+          var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var size = getCookie('cngov_size') || localStorage.getItem('cngov-reading-size');
+          if (size) document.documentElement.style.setProperty('--reading-size', size + 'px');
+        } catch (e) {}
+      })();
+    </script><title>技术如何改变一场战争？ · 折腾 · 千金散</title> <meta name="description" content="战争常被写成谋略与勇武的故事，技术退居背景。但技术真正改变的是训练、后勤与组织方式：能造什么、能训练谁、能供应多久，战场上的胜负往往只是这些变化的结果，这决定了战争的形态。"> <meta name="robots" content="index, follow, max-image-preview:large"> <link rel="canonical" href="https://reform.cngov.org/technology-in-warfare/"> <link rel="alternate" hreflang="zh-CN" href="https://reform.cngov.org/technology-in-warfare/"><link rel="alternate" hreflang="en-US" href="https://reform.cngov.org/en/technology-in-warfare/"><link rel="alternate" hreflang="x-default" href="https://reform.cngov.org/technology-in-warfare/"> <meta property="og:type" content="article"> <meta property="og:site_name" content="千金散 · 折腾"> <meta property="og:title" content="技术如何改变一场战争？ · 折腾 · 千金散"> <meta property="og:description" content="战争常被写成谋略与勇武的故事，技术退居背景。但技术真正改变的是训练、后勤与组织方式：能造什么、能训练谁、能供应多久，战场上的胜负往往只是这些变化的结果，这决定了战争的形态。"> <meta property="og:url" content="https://reform.cngov.org/technology-in-warfare/"> <meta property="og:locale" content="zh_CN">  <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="技术如何改变一场战争？ · 折腾 · 千金散"> <meta name="twitter:description" content="战争常被写成谋略与勇武的故事，技术退居背景。但技术真正改变的是训练、后勤与组织方式：能造什么、能训练谁、能供应多久，战场上的胜负往往只是这些变化的结果，这决定了战争的形态。">  <meta property="article:published_time" content="2026-12-02T00:00:00.000Z"> <meta property="article:modified_time" content="2026-12-02T00:00:00.000Z"> <meta name="generator" content="Astro"> <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"千金散 · 折腾","url":"https://reform.cngov.org","inLanguage":"zh-CN"},{"@context":"https://schema.org","@type":"Article","headline":"技术如何改变一场战争？","description":"战争常被写成谋略与勇武的故事，技术退居背景。但技术真正改变的是训练、后勤与组织方式：能造什么、能训练谁、能供应多久，战场上的胜负往往只是这些变化的结果，这决定了战争的形态。","datePublished":"2026-12-02T00:00:00.000Z","dateModified":"2026-12-02T00:00:00.000Z","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Qianjin San"},"publisher":{"@type":"Organization","name":"Qianjin San"}}]</script><link rel="stylesheet" href="/_astro/BaseLayout.DvvBNoWh.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header" id="siteHeader"> <div class="header-inner"> <a class="brand" href="https://cngov.org/" aria-label="千金散，回主站"> <span class="brand-mark">千金散</span> <span class="brand-sub">Qianjin San</span> </a> <nav class="main-nav" aria-label="故事频道"> <a class="nav-link" href="https://throne.cngov.org/">龙椅</a><a class="nav-link" href="https://reform.cngov.org/" aria-current="page">折腾</a><a class="nav-link" href="https://injustice.cngov.org/">背锅</a><a class="nav-link" href="https://war.cngov.org/">开战</a><a class="nav-link" href="https://empire.cngov.org/">散场</a><a class="nav-link" href="https://power.cngov.org/">当官</a><a class="nav-link" href="https://people.cngov.org/">局中人</a><a class="nav-link" href="https://ideas.cngov.org/">说法</a><a class="nav-link" href="https://life.cngov.org/">过日子</a> </nav> <div class="header-actions"> <a class="icon-btn channels-btn" href="https://cngov.org/#channels" aria-label="全部频道"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </a> <a class="icon-btn" href="/search/" aria-label="搜索"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> </a> <a class="icon-btn lang-btn" href="/en/technology-in-warfare/" hreflang="en" aria-label="Switch to English"> EN </a> <button class="icon-btn" type="button" id="themeToggle" aria-label="切换明暗"> <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const toggle = document.getElementById('themeToggle');
+    const sun = toggle && toggle.querySelector('.icon-sun');
+    const moon = toggle && toggle.querySelector('.icon-moon');
+    const root = document.documentElement;
+
+    function paint() {
+      const dark = root.dataset.theme === 'dark';
+      if (sun) sun.style.display = dark ? 'none' : '';
+      if (moon) moon.style.display = dark ? '' : 'none';
+      if (toggle) toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    paint();
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem('cngov-theme', next);
+          var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+          document.cookie = 'cngov_theme=' + next + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+        } catch (e) {}
+        paint();
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script> <main id="main">  <div class="progress" id="readingProgress"></div> <article class="article"> <div class="narrow"> <header class="article-head"> <div class="crumbs"> <a href="https://reform.cngov.org/">折腾</a> <span>/</span> <span>WC-085</span> <span>/</span> <span>china</span> <span>/</span><span>中国历史</span> </div> <h1 class="article-title">技术如何改变一场战争？</h1> <p class="article-hook">技术先改变军营，再改变战场。</p> <div class="article-meta"> <span class="tag">折腾</span> <span>2026 年 12 月 2 日</span> <span>约 9 分钟</span> <span>5 条来源</span> </div> </header>  <div class="prose"> <h2 id="开场">开场</h2>
+<p>战争故事通常这样讲：双方对峙，将领运筹，某次关键决战决定胜负。武器被写成背景道具，好像只要谋略足够高明，用什么打仗都差不多。</p>
+<p>但把时间尺度拉长，会发现另一条线索：<strong>能打什么仗，先取决于能造什么、能训练谁、能供应多久。</strong> 技术改变战争的方式，比”某种新武器更致命”要复杂得多。</p>
+<h2 id="那天">那天</h2>
+<p>从材料看，几次关键变化都遵循相似路径。</p>
+<p>铁器普及之后，兵器的获取成本下降，更多人能够被武装。弩的出现让步兵有了对抗骑兵的可能，因为它对使用者的体能要求相对可控，训练周期也更容易安排。但这不意味着”有弩就赢”——弩的制造、维修、箭矢供应都需要稳定的手工与物资体系。</p>
+<p>筑城技术的改变，影响的是攻防节奏。城墙越高厚，围城时间越长，后勤压力越大。攻城器械随之发展，双方进入持续的相互适应。</p>
+<p>火器进入战场后，早期作用常被高估。它需要配套的架设方式、火药供应、训练流程与战术位置。只有当这些条件逐渐齐备，火器才从”令人惊惧的器物”变成军队编制的一部分。</p>
+<p>每一次变化都说明同一件事：技术不是单独上场的。</p>
+<h2 id="你可能以为">你可能以为</h2>
+<p>第一种直觉是<strong>技术决定胜负</strong>。战场结果由许多变量共同构成，技术在其中是重要变量，但不是唯一变量，更不是自动生效的变量。</p>
+<p>第二种直觉是<strong>古代技术落后，所以战争主要靠人数</strong>。这是一种以近代标准回望的误解。古代军事体系有自身的技术复杂性，只是它的组织方式与近代不同。</p>
+<p>第三种直觉是<strong>技术一旦出现就立刻改变战争</strong>。实际上从”被造出来”到”被编制吸收”，中间常常隔很长时间，取决于成本、训练与制度接纳速度。</p>
+<h2 id="往上翻">往上翻</h2>
+<p>从兵书与技术文献里，可以看到三层机制。</p>
+<p><strong>第一层是可用性。</strong> 一种器物要能批量制造、易于维修，才可能进入军队。只存在于少数精工手中的技术，影响有限。</p>
+<p><strong>第二层是可训练性。</strong> 武器越复杂，训练成本越高。能否在有限时间内把普通人训练成合格使用者，决定了技术的规模化程度。</p>
+<p><strong>第三层是可持续供应。</strong> 箭矢、火药、铁料、木料的供应，往往比武器本身更难解决。战争的持续时间，常常由最薄弱的供应环节决定。</p>
+<p>三层都具备，技术才会改变战争。缺任何一层，它就停留在”先进但无效”的状态。</p>
+<table>
+<thead>
+<tr>
+<th>技术变化</th>
+<th>改变的能力</th>
+<th>改变的组织</th>
+<th>引入的新依赖</th>
+<th>被抵消的方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>铁兵器普及</td>
+<td>更多人可被武装</td>
+<td>征发与训练规模扩大</td>
+<td>铁料与工匠供应</td>
+<td>冶炼产能不足</td>
+</tr>
+<tr>
+<td>弩的使用</td>
+<td>步兵对抗骑兵</td>
+<td>训练周期缩短</td>
+<td>箭矢与机件维修</td>
+<td>补给中断</td>
+</tr>
+<tr>
+<td>筑城技术</td>
+<td>防御能力上升</td>
+<td>围城与守城常态化</td>
+<td>粮草与工期</td>
+<td>长期围困消耗</td>
+</tr>
+<tr>
+<td>火器应用</td>
+<td>破甲与震慑</td>
+<td>编制与战术重组</td>
+<td>火药与炮车</td>
+<td>装填慢、受天气影响</td>
+</tr>
+</tbody>
+</table>
+<h2 id="原来如此">原来如此</h2>
+<p>技术改变战争，不是靠某一件神器，而是靠<strong>改变”谁可以被训练成士兵、要训练多久、需要多少物资维持”</strong>。</p>
+<p>换句话说，技术先改变军营和仓库，再改变战场。战场上看到的差别，其实是组织能力差别的外显。</p>
+<h2 id="可是">可是</h2>
+<p>技术决定论是最常见的争议。支持者强调器物改变历史的节奏，批评者则指出同样的技术在不同的组织中效果差异极大。两种看法都有材料支持，分歧在于把哪一层当作主要解释变量。</p>
+<p>另一个争议是火器在中国的发展路径。为什么早期火器没有带来某些地区出现的那种军事变革，是一个长期讨论的问题。可能的解释包括组织激励、资源分配与战术适配，但没有单一答案。</p>
+<p>还有一个较少被讨论的问题是技术扩散的不均衡。同一项技术在不同地区的采用速度差别很大，原因在于工匠体系、材料来源与既有战术习惯各不相同。因此，技术史不能只写”何时出现”，还要写”何时被稳定使用”。这两件事之间的间隔，往往比发明本身更能说明一个社会的组织能力。也正因为如此，单纯比较不同军队”拥有什么武器”，常常得不出有意义的结论。</p>
+<h2 id="后来">后来</h2>
+<p>把技术从背景拉到前景，不是要把战争史写成器物史，而是承认一件事：谋略与勇气需要在物质条件上运行。能造什么、能训练谁、能供应多久，划定了谋略可以施展的范围。</p>
+<p>问”技术如何改变一场战争”，答案不在某一场决战里，而在决战之前的军营与仓库里。</p>
+<h2 id="且听下回">且听下回</h2>
+<ul>
+<li>《将军出征前先解决什么？》</li>
+<li>《战争为什么这么花钱？》</li>
+<li>《古代工匠如何养活自己？》</li>
+</ul> </div> <details class="evidence"> <summary>证据抽屉（展开看来源）</summary> <div class="evidence-body"> <ul> <li>《武经总要》</li><li>《纪效新书》《练兵实纪》</li><li>《天工开物·五金》《天工开物·火药》</li><li>《汉书·艺文志》《隋书·经籍志》中的兵家著录</li><li>科技史与军事史研究著作（版本与页码待编辑核验，不作为独立来源）</li> </ul> <p class="note"> 来源是写作线索，不等于逐字引用。涉及争议处已在「可是」一节并列不同说法；引文与数字以原书为准。 </p> </div> </details> <section class="related"> <h2>相关故事</h2> <div class="related-list"> <a class="related-card" href="https://reform.cngov.org/twice-invented/"> <span class="related-id">WC-094</span> <span> <span class="related-title" style="display:block">为什么技术常常&quot;发明两次&quot;？</span> <span class="related-reason" style="display:block">同写「技术」：《技术如何改变一场战争？》看到的是技术先改变军营，再改变战场；《为什么技术常常&quot;发明两次&quot;？》把它推到另一面：难的常常不是想到，而是让它可用。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">折腾</span> </a><a class="related-card" href="https://reform.cngov.org/cost-of-war/"> <span class="related-id">WC-079</span> <span> <span class="related-title" style="display:block">战争为什么这么花钱？</span> <span class="related-reason" style="display:block">同写「军事」：《技术如何改变一场战争？》看到的是技术先改变军营，再改变战场；《战争为什么这么花钱？》把它推到另一面：战争消耗的是整个后勤系统。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">折腾</span> </a><a class="related-card" href="https://throne.cngov.org/life-after-abdication/"> <span class="related-id">WC-057</span> <span> <span class="related-title" style="display:block">皇帝退位后还能决定什么？</span> <span class="related-reason" style="display:block">同写「跨朝代」：《技术如何改变一场战争？》看到的是技术先改变军营，再改变战场；《皇帝退位后还能决定什么？》把它推到另一面：让出了皇位，还能留住什么。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">龙椅</span> </a> </div> </section> <p class="correction"> 故事讲错了？ <a href="mailto:hello@cngov.org?subject=%5BWC-085%5D%20%E7%BA%A0%E9%94%99">告诉我们</a>
+· WC-085 </p> </div> </article>   </main> <footer class="site-footer"> <div class="container"> <div class="footer-top"> <div class="footer-brand"> <span class="brand-mark">千金散</span> <p> 千金散尽还复来。一个说书人的档案馆：人怎么拿到权力，又怎么失去它。 </p> </div> <div class="footer-cols"> <div class="footer-col"> <h3>九个频道</h3> <a href="https://throne.cngov.org/">龙椅</a><a href="https://reform.cngov.org/">折腾</a><a href="https://injustice.cngov.org/">背锅</a><a href="https://war.cngov.org/">开战</a><a href="https://empire.cngov.org/">散场</a><a href="https://power.cngov.org/">当官</a><a href="https://people.cngov.org/">局中人</a><a href="https://ideas.cngov.org/">说法</a><a href="https://life.cngov.org/">过日子</a> </div> <div class="footer-col"> <h3>本站</h3> <a href="https://cngov.org/">主站</a> <a href="https://cngov.org/#channels">频道地图</a> <a href="/search/">搜索</a> <a href="/me/">我的设置</a> <a href="/about/">关于</a> <a href="https://images.cngov.org/">图片站</a> </div> </div> </div> <div class="footer-bottom"> <span>© 2026 千金散 · 独立非政府网站，与任何政府机构无关。</span> <span>图片来源、授权与 AI 提示词在图片站公开可查。</span> </div> </div> </footer> <nav class="bottom-nav" aria-label="主要导航"> <a class="bottom-item" href="https://cngov.org/"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg> <span>今日</span> </a> <a class="bottom-item" href="https://cngov.org/#channels"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> <span>频道</span> </a> <a class="bottom-item" href="/search/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> <span>搜索</span> </a> <a class="bottom-item" href="https://cngov.org/#following"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg> <span>在追</span> </a> <a class="bottom-item" href="/me/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg> <span>我的</span> </a> </nav> <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script> <script>(function(){const storyId = "WC-085";
+const storyTitle = "技术如何改变一场战争？";
+const storyUrl = "https://reform.cngov.org/technology-in-warfare/";
+const storyTheme = "reform";
+const storySlug = "technology-in-warfare";
+const storyLang = "zh";
+const storyThemeLabel = "折腾";
+
+  (function () {
+    var bar = document.getElementById('readingProgress');
+    function update() {
+      var el = document.documentElement;
+      var max = el.scrollHeight - el.clientHeight;
+      if (bar) bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+
+    try {
+      var items = JSON.parse(localStorage.getItem('cngov-following') || '[]');
+      items = items.filter(function (item) { return item.id !== storyId; });
+      items.unshift({
+        id: storyId,
+        title: storyTitle,
+        url: storyUrl,
+        theme: storyTheme,
+        themeLabel: storyThemeLabel,
+        readAt: new Date().toISOString().slice(0, 10),
+      });
+      localStorage.setItem('cngov-following', JSON.stringify(items.slice(0, 20)));
+    } catch (e) {}
+
+    try {
+      function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+        return match ? decodeURIComponent(match[1]) : null;
+      }
+      var trail = [];
+      try { trail = JSON.parse(getCookie('cngov_following') || '[]'); } catch (e) {}
+      trail = trail.filter(function (item) { return item.id !== storyId; });
+      trail.unshift({ id: storyId, theme: storyTheme, slug: storySlug, lang: storyLang, t: Date.now() });
+      var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+      document.cookie = 'cngov_following=' + encodeURIComponent(JSON.stringify(trail.slice(0, 20))) + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+    } catch (e) {}
+  })();
+})();</script> </body> </html>

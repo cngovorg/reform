@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2e9d7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><script>
+      (function () {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+        try {
+          var saved = getCookie('cngov_theme') || localStorage.getItem('cngov-theme') || 'system';
+          var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var size = getCookie('cngov_size') || localStorage.getItem('cngov-reading-size');
+          if (size) document.documentElement.style.setProperty('--reading-size', size + 'px');
+        } catch (e) {}
+      })();
+    </script><title>一个朝廷如何征收和运输粮食？ · 折腾 · 千金散</title> <meta name="description" content="征收只是粮食制度的前半段。从税粮入仓到漕运北上，每一道转运都在产生损耗与成本。拆开这条链条，看粮食如何跨越漫长的制度关卡，变成朝廷真正能用上的资源，也看那些没写进账册的代价最终由谁承担。"> <meta name="robots" content="index, follow, max-image-preview:large"> <link rel="canonical" href="https://reform.cngov.org/grain-and-transport/"> <link rel="alternate" hreflang="zh-CN" href="https://reform.cngov.org/grain-and-transport/"><link rel="alternate" hreflang="en-US" href="https://reform.cngov.org/en/grain-and-transport/"><link rel="alternate" hreflang="x-default" href="https://reform.cngov.org/grain-and-transport/"> <meta property="og:type" content="article"> <meta property="og:site_name" content="千金散 · 折腾"> <meta property="og:title" content="一个朝廷如何征收和运输粮食？ · 折腾 · 千金散"> <meta property="og:description" content="征收只是粮食制度的前半段。从税粮入仓到漕运北上，每一道转运都在产生损耗与成本。拆开这条链条，看粮食如何跨越漫长的制度关卡，变成朝廷真正能用上的资源，也看那些没写进账册的代价最终由谁承担。"> <meta property="og:url" content="https://reform.cngov.org/grain-and-transport/"> <meta property="og:locale" content="zh_CN">  <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="一个朝廷如何征收和运输粮食？ · 折腾 · 千金散"> <meta name="twitter:description" content="征收只是粮食制度的前半段。从税粮入仓到漕运北上，每一道转运都在产生损耗与成本。拆开这条链条，看粮食如何跨越漫长的制度关卡，变成朝廷真正能用上的资源，也看那些没写进账册的代价最终由谁承担。">  <meta property="article:published_time" content="2026-12-02T00:00:00.000Z"> <meta property="article:modified_time" content="2026-12-02T00:00:00.000Z"> <meta name="generator" content="Astro"> <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"千金散 · 折腾","url":"https://reform.cngov.org","inLanguage":"zh-CN"},{"@context":"https://schema.org","@type":"Article","headline":"一个朝廷如何征收和运输粮食？","description":"征收只是粮食制度的前半段。从税粮入仓到漕运北上，每一道转运都在产生损耗与成本。拆开这条链条，看粮食如何跨越漫长的制度关卡，变成朝廷真正能用上的资源，也看那些没写进账册的代价最终由谁承担。","datePublished":"2026-12-02T00:00:00.000Z","dateModified":"2026-12-02T00:00:00.000Z","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Qianjin San"},"publisher":{"@type":"Organization","name":"Qianjin San"}}]</script><link rel="stylesheet" href="/_astro/BaseLayout.DvvBNoWh.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header" id="siteHeader"> <div class="header-inner"> <a class="brand" href="https://cngov.org/" aria-label="千金散，回主站"> <span class="brand-mark">千金散</span> <span class="brand-sub">Qianjin San</span> </a> <nav class="main-nav" aria-label="故事频道"> <a class="nav-link" href="https://throne.cngov.org/">龙椅</a><a class="nav-link" href="https://reform.cngov.org/" aria-current="page">折腾</a><a class="nav-link" href="https://injustice.cngov.org/">背锅</a><a class="nav-link" href="https://war.cngov.org/">开战</a><a class="nav-link" href="https://empire.cngov.org/">散场</a><a class="nav-link" href="https://power.cngov.org/">当官</a><a class="nav-link" href="https://people.cngov.org/">局中人</a><a class="nav-link" href="https://ideas.cngov.org/">说法</a><a class="nav-link" href="https://life.cngov.org/">过日子</a> </nav> <div class="header-actions"> <a class="icon-btn channels-btn" href="https://cngov.org/#channels" aria-label="全部频道"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </a> <a class="icon-btn" href="/search/" aria-label="搜索"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> </a> <a class="icon-btn lang-btn" href="/en/grain-and-transport/" hreflang="en" aria-label="Switch to English"> EN </a> <button class="icon-btn" type="button" id="themeToggle" aria-label="切换明暗"> <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const toggle = document.getElementById('themeToggle');
+    const sun = toggle && toggle.querySelector('.icon-sun');
+    const moon = toggle && toggle.querySelector('.icon-moon');
+    const root = document.documentElement;
+
+    function paint() {
+      const dark = root.dataset.theme === 'dark';
+      if (sun) sun.style.display = dark ? 'none' : '';
+      if (moon) moon.style.display = dark ? '' : 'none';
+      if (toggle) toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    paint();
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem('cngov-theme', next);
+          var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+          document.cookie = 'cngov_theme=' + next + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+        } catch (e) {}
+        paint();
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script> <main id="main">  <div class="progress" id="readingProgress"></div> <article class="article"> <div class="narrow"> <header class="article-head"> <div class="crumbs"> <a href="https://reform.cngov.org/">折腾</a> <span>/</span> <span>WC-078</span> <span>/</span> <span>china</span> <span>/</span><span>明</span> </div> <h1 class="article-title">一个朝廷如何征收和运输粮食？</h1> <p class="article-hook">收得上来，不等于运得到、用得上。</p> <div class="article-meta"> <span class="tag">折腾</span> <span>2026 年 12 月 2 日</span> <span>约 9 分钟</span> <span>3 条来源</span> </div> </header>  <div class="prose"> <h2 id="开场">开场</h2>
+<p>讨论古代赋税，我们习惯问”收了多少”。但一份粮册上的数字，和朝廷真正能调动的粮食之间，隔着很长一段路。征收只是前半段，后半段是运输、仓储与分发。<strong>收得上来，不等于运得到，更不等于用得上。</strong></p>
+<h2 id="那天">那天</h2>
+<p>以明代漕运为例。秋粮征收后，农户把粮食交到指定地点，地方官负责验收与集中；随后粮船编队北上，沿途要经过多个转运节点，最终抵达京仓或指定边镇。途中粮食会被消耗——船工口粮、损耗、折算，还有各种名目的额外负担。抵达之后，还要经过验收，合格才算真正入库。</p>
+<p>链条由此展开：输入是农户缴纳的税粮；处理者是地方官府、漕运机构与沿途仓储；输出是抵达京仓或边镇的可用粮食；承担后果的，是交粮的农户、押运的差役，以及依赖这些粮食的军队与京师人口。</p>
+<p>漕运的难处还在于节奏。粮食的征收有季节性，京师与边镇的消费却是常年性的；运输受水位、天气与河道条件制约，不可能均匀分布。制度必须在不确定的自然条件下维持相对稳定的供应，这比单纯搬运更难。</p>
+<h2 id="你可能以为">你可能以为</h2>
+<p>第一种直觉是<strong>税收数字等于国库所得</strong>。账面上的征收量，扣除运输损耗与沿途支出后，才是实际可用部分。两者之间的差额，常常比想象中大。</p>
+<p>第二种直觉是<strong>运输只是物流技术问题</strong>。粮运牵动征发、船役、仓储与财政折算，是制度问题，不只是技术安排。</p>
+<p>第三种直觉是<strong>途中损耗全是贪腐</strong>。损耗确实有腐败成分，但也包含合理的消耗与风险成本。把所有差额都归为道德问题，会看不清制度本身。</p>
+<h2 id="往上翻">往上翻</h2>
+<p>《明史·食货志》与漕运资料共同呈现的，是一套围绕粮食流动建立的庞大制度。理解它，可以盯住三个环节。</p>
+<p><strong>第一，征收环节。</strong> 税粮按田亩与人户分摊，地方官负责催征与验收。这一步决定了谁交、交多少，也决定了负担如何分布。</p>
+<p><strong>第二，转运环节。</strong> 粮食从地方到中央要经历多次交接。为了降低全程运输的困难，制度上会设置分段转运与仓储节点。但每一次分段，都增加了经手人与可能的损耗。</p>
+<p><strong>第三，使用环节。</strong> 粮食抵达后要进入京仓或边镇仓，经过验收才能成为可用储备。验收标准、折算方式与发放对象，决定了它最终流向哪里。</p>
+<p>三个环节连起来看，会发现真正稀缺的不是粮食总量，而是”在正确地点、正确时间的可用粮食”。这一点，是单纯看征收数字看不见的。</p>
+<p>另一个值得注意的机制是”折色”。当实物运输成本过高时，朝廷可能允许以银钱或其他物品折算税粮。折算简化了运输，却把价格风险引入财政：粮价波动会影响实际购买力。选择实物还是折色，本质上是在运输成本与市场风险之间权衡。</p>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>输入</th>
+<th>处理者</th>
+<th>输出</th>
+<th>承担后果者</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>征收</td>
+<td>田赋税粮</td>
+<td>地方官府</td>
+<td>集中到官仓的粮食</td>
+<td>纳税农户</td>
+</tr>
+<tr>
+<td>兑运</td>
+<td>官仓粮食</td>
+<td>漕运机构</td>
+<td>编队北上的粮船</td>
+<td>运丁与差役</td>
+</tr>
+<tr>
+<td>沿途转运</td>
+<td>在途粮食</td>
+<td>仓储与押运人员</td>
+<td>分段接续的粮草</td>
+<td>沿途民众</td>
+</tr>
+<tr>
+<td>验收</td>
+<td>抵达的粮食</td>
+<td>仓场官员</td>
+<td>入库储备</td>
+<td>京师与边镇</td>
+</tr>
+<tr>
+<td>发放</td>
+<td>入库粮食</td>
+<td>财政与军政机构</td>
+<td>军饷与赈济</td>
+<td>军队与灾民</td>
+</tr>
+</tbody>
+</table>
+<h2 id="原来如此">原来如此</h2>
+<p>粮食制度的真正瓶颈不在”收”，而在”转”。每一次搬运都会产生成本，这些成本不会凭空消失，只会被转嫁到某个环节——通常是纳税人与地方。朝廷看到的入库数，已经是层层扣除之后的结果。</p>
+<p>因此，评价粮食制度不能只看征收额，还要看它把多少成本留在了链条之外。那些没有被写进账册的损耗，往往才是制度运行的真实代价。</p>
+<h2 id="可是">可是</h2>
+<p>漕运支撑了京师与边防，也养出庞大的依赖群体：船工、运丁、仓役以及沿线的相关行业。它既是财政制度，也是社会组织方式。</p>
+<p>争议集中在实物征收与折色征收之间。运输实物成本高，折成银钱便于流转，却会让地方与市场深度绑定。不同朝代的选择不同，效果也因时而异，很难说哪一种绝对更优。</p>
+<p>还有一层争议关乎负担分配。漕运的便利往往以沿河地区的人力与物资征发为代价，受益者是京师与边防，承担者却是沿途州县。这种空间上的错位，使同一项制度在不同地区得到完全不同的评价。</p>
+<h2 id="后来">后来</h2>
+<p>一个朝廷如何征收和运输粮食？答案是：先把它收上来，再让它穿越一串制度关卡，最后成为能在正确地点使用的资源。案卷里最该被看见的，不是征收数字，而是数字背后那段漫长、昂贵、由许多人共同承担的转运之路。</p>
+<h2 id="且听下回">且听下回</h2>
+<ul>
+<li>《战争为什么这么花钱？》</li>
+<li>《古代交通和通信有多慢？》</li>
+<li>《将军出征前先解决什么？》</li>
+</ul> </div> <details class="evidence"> <summary>证据抽屉（展开看来源）</summary> <div class="evidence-body"> <ul> <li>《明史·食货志》</li><li>漕运资料</li><li>税制与运输史研究</li> </ul> <p class="note"> 来源是写作线索，不等于逐字引用。涉及争议处已在「可是」一节并列不同说法；引文与数字以原书为准。 </p> </div> </details> <section class="related"> <h2>相关故事</h2> <div class="related-list"> <a class="related-card" href="https://empire.cngov.org/dynasty-finance/"> <span class="related-id">WC-214</span> <span> <span class="related-title" style="display:block">王朝中后期为什么总是缺钱？</span> <span class="related-reason" style="display:block">同写「财政」：《一个朝廷如何征收和运输粮食？》看到的是收得上来，不等于运得到、用得上；《王朝中后期为什么总是缺钱？》把它推到另一面：国库空了，为什么最先挨骂的是最会管钱的人。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">散场</span> </a><a class="related-card" href="https://empire.cngov.org/dynasty-annual-report/"> <span class="related-id">WC-227</span> <span> <span class="related-title" style="display:block">如果古代王朝也有年度报告</span> <span class="related-reason" style="display:block">同写「制度」：《一个朝廷如何征收和运输粮食？》看到的是收得上来，不等于运得到、用得上；《如果古代王朝也有年度报告》把它推到另一面：用现代结构提问，但不强行套用。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">散场</span> </a><a class="related-card" href="https://reform.cngov.org/logistics-before-battle/"> <span class="related-id">WC-074</span> <span> <span class="related-title" style="display:block">将军出征前先解决什么？</span> <span class="related-reason" style="display:block">同写「财政」：《一个朝廷如何征收和运输粮食？》看到的是收得上来，不等于运得到、用得上；《将军出征前先解决什么？》把它推到另一面：粮草与情报可能比阵前更重要。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">折腾</span> </a> </div> </section> <p class="correction"> 故事讲错了？ <a href="mailto:hello@cngov.org?subject=%5BWC-078%5D%20%E7%BA%A0%E9%94%99">告诉我们</a>
+· WC-078 </p> </div> </article>   </main> <footer class="site-footer"> <div class="container"> <div class="footer-top"> <div class="footer-brand"> <span class="brand-mark">千金散</span> <p> 千金散尽还复来。一个说书人的档案馆：人怎么拿到权力，又怎么失去它。 </p> </div> <div class="footer-cols"> <div class="footer-col"> <h3>九个频道</h3> <a href="https://throne.cngov.org/">龙椅</a><a href="https://reform.cngov.org/">折腾</a><a href="https://injustice.cngov.org/">背锅</a><a href="https://war.cngov.org/">开战</a><a href="https://empire.cngov.org/">散场</a><a href="https://power.cngov.org/">当官</a><a href="https://people.cngov.org/">局中人</a><a href="https://ideas.cngov.org/">说法</a><a href="https://life.cngov.org/">过日子</a> </div> <div class="footer-col"> <h3>本站</h3> <a href="https://cngov.org/">主站</a> <a href="https://cngov.org/#channels">频道地图</a> <a href="/search/">搜索</a> <a href="/me/">我的设置</a> <a href="/about/">关于</a> <a href="https://images.cngov.org/">图片站</a> </div> </div> </div> <div class="footer-bottom"> <span>© 2026 千金散 · 独立非政府网站，与任何政府机构无关。</span> <span>图片来源、授权与 AI 提示词在图片站公开可查。</span> </div> </div> </footer> <nav class="bottom-nav" aria-label="主要导航"> <a class="bottom-item" href="https://cngov.org/"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg> <span>今日</span> </a> <a class="bottom-item" href="https://cngov.org/#channels"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> <span>频道</span> </a> <a class="bottom-item" href="/search/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> <span>搜索</span> </a> <a class="bottom-item" href="https://cngov.org/#following"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg> <span>在追</span> </a> <a class="bottom-item" href="/me/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg> <span>我的</span> </a> </nav> <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script> <script>(function(){const storyId = "WC-078";
+const storyTitle = "一个朝廷如何征收和运输粮食？";
+const storyUrl = "https://reform.cngov.org/grain-and-transport/";
+const storyTheme = "reform";
+const storySlug = "grain-and-transport";
+const storyLang = "zh";
+const storyThemeLabel = "折腾";
+
+  (function () {
+    var bar = document.getElementById('readingProgress');
+    function update() {
+      var el = document.documentElement;
+      var max = el.scrollHeight - el.clientHeight;
+      if (bar) bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+
+    try {
+      var items = JSON.parse(localStorage.getItem('cngov-following') || '[]');
+      items = items.filter(function (item) { return item.id !== storyId; });
+      items.unshift({
+        id: storyId,
+        title: storyTitle,
+        url: storyUrl,
+        theme: storyTheme,
+        themeLabel: storyThemeLabel,
+        readAt: new Date().toISOString().slice(0, 10),
+      });
+      localStorage.setItem('cngov-following', JSON.stringify(items.slice(0, 20)));
+    } catch (e) {}
+
+    try {
+      function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+        return match ? decodeURIComponent(match[1]) : null;
+      }
+      var trail = [];
+      try { trail = JSON.parse(getCookie('cngov_following') || '[]'); } catch (e) {}
+      trail = trail.filter(function (item) { return item.id !== storyId; });
+      trail.unshift({ id: storyId, theme: storyTheme, slug: storySlug, lang: storyLang, t: Date.now() });
+      var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+      document.cookie = 'cngov_following=' + encodeURIComponent(JSON.stringify(trail.slice(0, 20))) + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+    } catch (e) {}
+  })();
+})();</script> </body> </html>

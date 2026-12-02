@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2e9d7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><script>
+      (function () {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+        try {
+          var saved = getCookie('cngov_theme') || localStorage.getItem('cngov-theme') || 'system';
+          var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var size = getCookie('cngov_size') || localStorage.getItem('cngov-reading-size');
+          if (size) document.documentElement.style.setProperty('--reading-size', size + 'px');
+        } catch (e) {}
+      })();
+    </script><title>三省六部如何分权？ · 折腾 · 千金散</title> <meta name="description" content="三省六部常被讲成古代的分权典范，但它的目的不是效率，而是让任何单一权力都难以独大。本文顺着诏令从起草、审核到执行的路径，看宰相权力如何被拆开、相互牵制又必须协作，以及这种设计在真实政治中如何变形。"> <meta name="robots" content="index, follow, max-image-preview:large"> <link rel="canonical" href="https://reform.cngov.org/three-departments-six-ministries/"> <link rel="alternate" hreflang="zh-CN" href="https://reform.cngov.org/three-departments-six-ministries/"><link rel="alternate" hreflang="en-US" href="https://reform.cngov.org/en/three-departments-six-ministries/"><link rel="alternate" hreflang="x-default" href="https://reform.cngov.org/three-departments-six-ministries/"> <meta property="og:type" content="article"> <meta property="og:site_name" content="千金散 · 折腾"> <meta property="og:title" content="三省六部如何分权？ · 折腾 · 千金散"> <meta property="og:description" content="三省六部常被讲成古代的分权典范，但它的目的不是效率，而是让任何单一权力都难以独大。本文顺着诏令从起草、审核到执行的路径，看宰相权力如何被拆开、相互牵制又必须协作，以及这种设计在真实政治中如何变形。"> <meta property="og:url" content="https://reform.cngov.org/three-departments-six-ministries/"> <meta property="og:locale" content="zh_CN">  <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="三省六部如何分权？ · 折腾 · 千金散"> <meta name="twitter:description" content="三省六部常被讲成古代的分权典范，但它的目的不是效率，而是让任何单一权力都难以独大。本文顺着诏令从起草、审核到执行的路径，看宰相权力如何被拆开、相互牵制又必须协作，以及这种设计在真实政治中如何变形。">  <meta property="article:published_time" content="2026-12-02T00:00:00.000Z"> <meta property="article:modified_time" content="2026-12-02T00:00:00.000Z"> <meta name="generator" content="Astro"> <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"千金散 · 折腾","url":"https://reform.cngov.org","inLanguage":"zh-CN"},{"@context":"https://schema.org","@type":"Article","headline":"三省六部如何分权？","description":"三省六部常被讲成古代的分权典范，但它的目的不是效率，而是让任何单一权力都难以独大。本文顺着诏令从起草、审核到执行的路径，看宰相权力如何被拆开、相互牵制又必须协作，以及这种设计在真实政治中如何变形。","datePublished":"2026-12-02T00:00:00.000Z","dateModified":"2026-12-02T00:00:00.000Z","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Qianjin San"},"publisher":{"@type":"Organization","name":"Qianjin San"}}]</script><link rel="stylesheet" href="/_astro/BaseLayout.DvvBNoWh.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header" id="siteHeader"> <div class="header-inner"> <a class="brand" href="https://cngov.org/" aria-label="千金散，回主站"> <span class="brand-mark">千金散</span> <span class="brand-sub">Qianjin San</span> </a> <nav class="main-nav" aria-label="故事频道"> <a class="nav-link" href="https://throne.cngov.org/">龙椅</a><a class="nav-link" href="https://reform.cngov.org/" aria-current="page">折腾</a><a class="nav-link" href="https://injustice.cngov.org/">背锅</a><a class="nav-link" href="https://war.cngov.org/">开战</a><a class="nav-link" href="https://empire.cngov.org/">散场</a><a class="nav-link" href="https://power.cngov.org/">当官</a><a class="nav-link" href="https://people.cngov.org/">局中人</a><a class="nav-link" href="https://ideas.cngov.org/">说法</a><a class="nav-link" href="https://life.cngov.org/">过日子</a> </nav> <div class="header-actions"> <a class="icon-btn channels-btn" href="https://cngov.org/#channels" aria-label="全部频道"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </a> <a class="icon-btn" href="/search/" aria-label="搜索"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> </a> <a class="icon-btn lang-btn" href="/en/three-departments-six-ministries/" hreflang="en" aria-label="Switch to English"> EN </a> <button class="icon-btn" type="button" id="themeToggle" aria-label="切换明暗"> <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const toggle = document.getElementById('themeToggle');
+    const sun = toggle && toggle.querySelector('.icon-sun');
+    const moon = toggle && toggle.querySelector('.icon-moon');
+    const root = document.documentElement;
+
+    function paint() {
+      const dark = root.dataset.theme === 'dark';
+      if (sun) sun.style.display = dark ? 'none' : '';
+      if (moon) moon.style.display = dark ? '' : 'none';
+      if (toggle) toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    paint();
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem('cngov-theme', next);
+          var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+          document.cookie = 'cngov_theme=' + next + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+        } catch (e) {}
+        paint();
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script> <main id="main">  <div class="progress" id="readingProgress"></div> <article class="article"> <div class="narrow"> <header class="article-head"> <div class="crumbs"> <a href="https://reform.cngov.org/">折腾</a> <span>/</span> <span>WC-115</span> <span>/</span> <span>china</span> <span>/</span><span>隋唐</span> </div> <h1 class="article-title">三省六部如何分权？</h1> <p class="article-hook">分权不是为了更快，是为了谁都不能独断。</p> <div class="article-meta"> <span class="tag">折腾</span> <span>2026 年 12 月 2 日</span> <span>约 9 分钟</span> <span>5 条来源</span> </div> </header>  <div class="prose"> <h2 id="开场">开场</h2>
+<p>三省六部常被描述为成熟的分权设计，仿佛古人早已找到防止专权的办法。但把制度放回它发生的环境，会看到一个更冷静的动机：分权首先不是为了把事情做得更快，而是为了让谁都不能单独把事情做成。理解这一点，才能读懂它随后的种种变形。</p>
+<h2 id="那天">那天</h2>
+<p>一道诏令的诞生通常要经过几个环节：中书省负责起草，门下省负责审核，尚书省负责执行，尚书省下面再分六部处理具体事务。设计者希望每个环节都有自己的判断：起草的人不能既当裁判，审核的人可以驳回，执行的人只管落实。宰相的权力因此被拆散在流程里。但流程需要衔接，衔接就需要人。当几个部门的长官由同一批人担任，或当皇帝绕过流程直接下旨，纸面上的分权就会被现实改写。制度提供的是可能性，不是保证。</p>
+<p>还要看到，分权的设计者面对的是一个具体的历史难题：宰相权力过重会威胁皇权，过弱则政务无人统筹。三省六部是在这两个风险之间寻找平衡，而不是抽象地追求制度美观。</p>
+<h2 id="你可能以为">你可能以为</h2>
+<p>第一种直觉是分权等于民主。它是权力内部的自我约束，与普通民众无关。</p>
+<p>第二种直觉是三省六部一直有效运转。它经历过合并、虚化与重建，不同时期的实际形态差别很大。</p>
+<p>第三种直觉是效率低下等于设计失败。对设计者来说，慢一点、多一道审核，正是为了防止错误而付出的代价。</p>
+<h2 id="往上翻">往上翻</h2>
+<p>从材料看，三层结构值得注意。</p>
+<p><strong>第一层是流程分解。</strong> 起草、审核、执行分离，让每一步都有独立的责任主体。错误因此可以被定位，责任因此可以被追溯。</p>
+<p><strong>第二层是相互牵制。</strong> 门下省的封驳权是关键。它让诏令在生效前多一道关卡，也让宰相之间不能轻易串通。</p>
+<p><strong>第三层是最终裁决权。</strong> 所有分权都预设一个更高的仲裁者。皇帝保留这个位置，意味着分权是授予而非让渡。一旦仲裁者失去节制，牵制结构就可能失效。</p>
+<p>值得注意的是，六部的分工更多是事务分类，而不是权力制衡。真正制约宰相的是三省之间的关系，不是六部之间的平行。</p>
+<p>从实际运作看，三省之间的关系也并非始终对等。不同时期，某一省可能坐大，成为实际的中枢；另一些人则以宰相身份总揽数省事务，使纸面上的分离重新合流。制度提供的是框架，填充框架的是具体的人与权力格局。</p>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>名义职能</th>
+<th>实际效果</th>
+<th>潜在风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>中书起草</td>
+<td>提出诏令文本</td>
+<td>掌握议程起点</td>
+<td>可借起草引导决策</td>
+</tr>
+<tr>
+<td>门下审核</td>
+<td>封驳与复核</td>
+<td>增加一道纠错关卡</td>
+<td>形同虚设时失去意义</td>
+</tr>
+<tr>
+<td>尚书执行</td>
+<td>落实已定决策</td>
+<td>把命令转为事务</td>
+<td>执行权膨胀反客为主</td>
+</tr>
+<tr>
+<td>六部分工</td>
+<td>分类处理事务</td>
+<td>提高事务处理条理</td>
+<td>平行分工不等于制衡</td>
+</tr>
+<tr>
+<td>皇帝裁决</td>
+<td>最终仲裁</td>
+<td>维系整个结构</td>
+<td>绕过流程即瓦解分权</td>
+</tr>
+</tbody>
+</table>
+<h2 id="原来如此">原来如此</h2>
+<p>三省六部的本质，是把一个人的判断拆成几道可以相互质疑的程序。它提高的不是速度，而是错误被发现的概率。分权在这里是一种风险管理制度：宁可慢，也要让每一步留下痕迹、每一个决定可被追问。</p>
+<h2 id="可是">可是</h2>
+<p>一个争议是：三省六部是否真的限制了皇权？有研究认为它构成了有效约束，也有研究指出最终裁决权始终在皇帝手中，制度的效力取决于统治者的自我克制。两种判断指向同一个事实：制度能改变成本，不能取消意志。</p>
+<p>另一个争议是：这套制度对后世的影响有多大？它被后世反复引用，但实际形态几经变化。把某一时期的形态当成唯一标准，会误读整段历史。</p>
+<p>还有一个常被忽略的后果：分权让决策过程留下了更多可追溯的记录。每一道诏令经过谁的手、被谁驳回、由谁执行，都成为可以事后追查的痕迹。这种可追溯性本身，就是制度对权力的一种约束。</p>
+<h2 id="后来">后来</h2>
+<p>三省六部不是效率神话，而是一套关于怀疑的制度：它假设每个掌权者都可能出错，于是把决定拆开，让彼此看见、彼此拦住。它能运转，靠的是流程与人的配合；它变形，靠的是同一套配合被另一种权力逻辑接管。</p>
+<h2 id="且听下回">且听下回</h2>
+<ul>
+<li>《科举到底让谁受益？》</li>
+<li>《皇帝怎么防止大臣骗自己？》</li>
+<li>《科举如何改变隋唐政治？》</li>
+</ul> </div> <details class="evidence"> <summary>证据抽屉（展开看来源）</summary> <div class="evidence-body"> <ul> <li>《唐六典》</li><li>《旧唐书·职官志》</li><li>《新唐书·百官志》</li><li>《通典·职官》</li><li>隋唐三省六部制与中枢权力研究著作（版本与页码待编辑核验，不作为独立来源）</li> </ul> <p class="note"> 来源是写作线索，不等于逐字引用。涉及争议处已在「可是」一节并列不同说法；引文与数字以原书为准。 </p> </div> </details> <section class="related"> <h2>相关故事</h2> <div class="related-list"> <a class="related-card" href="https://reform.cngov.org/bridge-and-city/"> <span class="related-id">WC-095</span> <span> <span class="related-title" style="display:block">一座桥如何改变一座城？</span> <span class="related-reason" style="display:block">同写「隋唐」：《三省六部如何分权？》看到的是分权不是为了更快，是为了谁都不能独断；《一座桥如何改变一座城？》把它推到另一面：桥改的不是河，是人和货走哪条路。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">折腾</span> </a><a class="related-card" href="https://reform.cngov.org/equal-field-system/"> <span class="related-id">WC-116</span> <span> <span class="related-title" style="display:block">均田制如何分配土地？</span> <span class="related-reason" style="display:block">同写「隋唐」：《三省六部如何分权？》看到的是分权不是为了更快，是为了谁都不能独断；《均田制如何分配土地？》把它推到另一面：均田从来不是平分，而是按身份定价。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">折腾</span> </a><a class="related-card" href="https://injustice.cngov.org/tang-women-agency/"> <span class="related-id">WC-134</span> <span> <span class="related-title" style="display:block">唐代女性为什么更活跃？</span> <span class="related-reason" style="display:block">同写「隋唐」：《三省六部如何分权？》看到的是分权不是为了更快，是为了谁都不能独断；《唐代女性为什么更活跃？》把它推到另一面：活跃不等于自由，只是约束换了形状。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">背锅</span> </a> </div> </section> <p class="correction"> 故事讲错了？ <a href="mailto:hello@cngov.org?subject=%5BWC-115%5D%20%E7%BA%A0%E9%94%99">告诉我们</a>
+· WC-115 </p> </div> </article>   </main> <footer class="site-footer"> <div class="container"> <div class="footer-top"> <div class="footer-brand"> <span class="brand-mark">千金散</span> <p> 千金散尽还复来。一个说书人的档案馆：人怎么拿到权力，又怎么失去它。 </p> </div> <div class="footer-cols"> <div class="footer-col"> <h3>九个频道</h3> <a href="https://throne.cngov.org/">龙椅</a><a href="https://reform.cngov.org/">折腾</a><a href="https://injustice.cngov.org/">背锅</a><a href="https://war.cngov.org/">开战</a><a href="https://empire.cngov.org/">散场</a><a href="https://power.cngov.org/">当官</a><a href="https://people.cngov.org/">局中人</a><a href="https://ideas.cngov.org/">说法</a><a href="https://life.cngov.org/">过日子</a> </div> <div class="footer-col"> <h3>本站</h3> <a href="https://cngov.org/">主站</a> <a href="https://cngov.org/#channels">频道地图</a> <a href="/search/">搜索</a> <a href="/me/">我的设置</a> <a href="/about/">关于</a> <a href="https://images.cngov.org/">图片站</a> </div> </div> </div> <div class="footer-bottom"> <span>© 2026 千金散 · 独立非政府网站，与任何政府机构无关。</span> <span>图片来源、授权与 AI 提示词在图片站公开可查。</span> </div> </div> </footer> <nav class="bottom-nav" aria-label="主要导航"> <a class="bottom-item" href="https://cngov.org/"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg> <span>今日</span> </a> <a class="bottom-item" href="https://cngov.org/#channels"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> <span>频道</span> </a> <a class="bottom-item" href="/search/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> <span>搜索</span> </a> <a class="bottom-item" href="https://cngov.org/#following"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg> <span>在追</span> </a> <a class="bottom-item" href="/me/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg> <span>我的</span> </a> </nav> <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script> <script>(function(){const storyId = "WC-115";
+const storyTitle = "三省六部如何分权？";
+const storyUrl = "https://reform.cngov.org/three-departments-six-ministries/";
+const storyTheme = "reform";
+const storySlug = "three-departments-six-ministries";
+const storyLang = "zh";
+const storyThemeLabel = "折腾";
+
+  (function () {
+    var bar = document.getElementById('readingProgress');
+    function update() {
+      var el = document.documentElement;
+      var max = el.scrollHeight - el.clientHeight;
+      if (bar) bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+
+    try {
+      var items = JSON.parse(localStorage.getItem('cngov-following') || '[]');
+      items = items.filter(function (item) { return item.id !== storyId; });
+      items.unshift({
+        id: storyId,
+        title: storyTitle,
+        url: storyUrl,
+        theme: storyTheme,
+        themeLabel: storyThemeLabel,
+        readAt: new Date().toISOString().slice(0, 10),
+      });
+      localStorage.setItem('cngov-following', JSON.stringify(items.slice(0, 20)));
+    } catch (e) {}
+
+    try {
+      function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+        return match ? decodeURIComponent(match[1]) : null;
+      }
+      var trail = [];
+      try { trail = JSON.parse(getCookie('cngov_following') || '[]'); } catch (e) {}
+      trail = trail.filter(function (item) { return item.id !== storyId; });
+      trail.unshift({ id: storyId, theme: storyTheme, slug: storySlug, lang: storyLang, t: Date.now() });
+      var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+      document.cookie = 'cngov_following=' + encodeURIComponent(JSON.stringify(trail.slice(0, 20))) + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+    } catch (e) {}
+  })();
+})();</script> </body> </html>
