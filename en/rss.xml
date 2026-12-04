@@ -5,8 +5,15 @@
     <link>https://reform.cngov.org/en/</link>
     <description>Change it and you make enemies. Leave it and you die waiting. The pulse of every reformer.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:25:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:38:29 GMT</lastBuildDate>
     <atom:link href="https://reform.cngov.org/en/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rubber and Tin: How Colonial Southeast Asia Was Reassembled</title>
+      <link>https://reform.cngov.org/en/rubber-tin-southeast-asia/</link>
+      <guid isPermaLink="true">https://reform.cngov.org/en/rubber-tin-southeast-asia/</guid>
+      <description>Rubber and tin did not simply enrich colonial powers. Plantations, mines, railways, and labor regimes rearranged land, ethnicity, and power.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>What Did Sakoku Reform?</title>
       <link>https://reform.cngov.org/en/sakoku/</link>
@@ -418,13 +425,6 @@
       <link>https://reform.cngov.org/en/japanese-postwar-miracle/</link>
       <guid isPermaLink="true">https://reform.cngov.org/en/japanese-postwar-miracle/</guid>
       <description>Industrial policy, corporate welfare, export markets and Cold War demand combined to produce a growth machine with hidden costs.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>South Korea&apos;s June Struggle and the End of Military Rule</title>
-      <link>https://reform.cngov.org/en/korean-democratization/</link>
-      <guid isPermaLink="true">https://reform.cngov.org/en/korean-democratization/</guid>
-      <description>Student protests, labour strikes and middle-class outrage converged to end military rule and reopen the question of civilian control.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
